@@ -19,14 +19,48 @@ cypress/
 └── docs
 ```
 
-## Cenários Automatizados
+## Automated Test Cases
 
-### Usuários
+### Users
 
-- Cadastro com sucesso
-- E-mail já cadastrado
+- CT-USU-001 - Register user successfully
+- CT-USU-003 - Prevent duplicate email registration
 
 ### Login
 
-- Login com sucesso
-- Login inválido
+- CT-LOGIN-001 - Login successfully
+- CT-LOGIN-002 - Reject invalid credentials
+
+## Documentation
+
+API analysis available in:
+
+```text
+docs/api-analysis
+```
+
+Test cases available in:
+
+```text
+docs/test-cases
+```
+
+## How to Run
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run Cypress:
+
+```bash
+npx cypress open
+```
+
+Run tests in headless mode:
+
+```bash
+npx cypress run
+```
