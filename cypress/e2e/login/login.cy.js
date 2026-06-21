@@ -28,6 +28,14 @@ describe('Login', () => {
   });
 
 
+  it('CT-LOGIN-003 - Deve retornar token Bearer no formato correto', () => {
+    cy.getToken().then((authorization) => {
+      expect(authorization).to.be.a('string');
+      expect(authorization).to.match(/^Bearer\s.+/);
+    });
+  });
+
+
   it('CT-LOGIN-002 - Não deve realizar login com credenciais inválidas', () => {
 
     cy.request({
