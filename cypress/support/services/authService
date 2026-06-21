@@ -1,0 +1,17 @@
+// cypress/support/services/authService.js
+
+function login(usuario) {
+  return cy.request({
+    method: 'POST',
+    url: '/login',
+    body: {
+      email: usuario.email,
+      password: usuario.password
+    },
+    failOnStatusCode: false
+  });
+}
+
+module.exports = {
+  login
+};
